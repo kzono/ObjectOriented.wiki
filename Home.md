@@ -6,8 +6,8 @@ MVCとBCEは似ているが違うところもある。
 - BCE
 
 MVC のView と　Controller はユーザとのやり取りを行う、という意味で　BCEの Boudary に相当する。
- - Controller: ユーザからの指示を受け取る。 input
- - View: ユーザへの結果表示。 output
+ - Controller: ユーザからの指示を受け取る。 input.ゲームのコントローラーをイメージするとわかりやすい。
+ - View: ユーザへの結果表示。 output. システムの処理結果を画面に表示。
  - [MVCとBCEの違い](https://xtech.nikkei.com/it/members/NBY/techsquare/20040514/2/zu3.html)
 ## MVC
 - Wikipedia [Model View Controller](https://ja.wikipedia.org/wiki/Model_View_Controller)
