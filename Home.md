@@ -6,3 +6,6 @@ Welcome to the ObjectOriented wiki!
 - BCE
 
 ## MVC
+- Model
+- View
+- Controler
